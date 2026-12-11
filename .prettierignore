@@ -1,0 +1,23 @@
+# Build output
+dist/
+build/
+
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+
+# Source maps
+*.map
+
+# Lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
