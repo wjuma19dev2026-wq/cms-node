@@ -1,0 +1,68 @@
+
+extends ../layouts/layout
+
+block content
+  .container.py-5
+  .row.justify-content-center
+    .col-md-6.col-lg-5
+
+      .card.shadow-sm
+        .card-body.p-4
+
+          h2.text-center.mb-4 Registro
+
+          form(action="/register" method="POST")
+
+            .mb-3
+              label.form-label(for="first_name") Nombre
+              input#first_name.form-control(
+                type="text"
+                name="first_name"
+                placeholder="Ingresa tu nombre"
+                required
+              )
+
+            .mb-3
+              label.form-label(for="last_name") Apellido
+              input#last_name.form-control(
+                type="text"
+                name="last_name"
+                placeholder="Ingresa tu apellido"
+                required
+              )
+
+            .mb-3
+              label.form-label(for="email") Correo electrónico
+              input#email.form-control(
+                type="email"
+                name="email"
+                placeholder="correo@ejemplo.com"
+                required
+              )
+
+            .mb-3
+              label.form-label(for="password") Contraseña
+              input#password.form-control(
+                type="password"
+                name="password"
+                placeholder="********"
+                required
+              )
+
+            .mb-4
+              label.form-label(for="confirm_password") Confirmar contraseña
+              input#confirm_password.form-control(
+                type="password"
+                name="confirm_password"
+                placeholder="********"
+                required
+              )
+
+            .d-grid
+              button.btn.btn-primary(type="submit")
+                | Crear cuenta
+
+          .text-center.mt-3
+            p.mb-0
+              | ¿Ya tienes cuenta?
+              a.ms-1(href="/login") Iniciar sesión

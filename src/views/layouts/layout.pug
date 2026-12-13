@@ -1,0 +1,13 @@
+doctype html
+html(lang="es")
+  head
+    meta(charset="UTF-8")
+    link(rel="stylesheet" href="/css/bootstrap.min.css")
+    link(rel="stylesheet" href="/css/styles.css")
+    title CMS | #{title}
+  body
+    include ../partials/navbar
+    .container
+      block content
+    include ../partials/footer
+    script(src="/js/scripts.js")

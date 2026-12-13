@@ -1,0 +1,19 @@
+@font-face {
+  src: url('../fonts/PlusJakartaSans/PlusJakartaSans[wght].ttf')
+    format('truetype');
+  font-family: 'PlusJakartaSans';
+  font-style: normal;
+  font-weight: 400;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5 p,
+span,
+li,
+a {
+  font-family: 'PlusJakartaSans', sans-serif;
+}
