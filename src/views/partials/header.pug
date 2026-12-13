@@ -1,0 +1,22 @@
+header.topbar
+  button.mobile-menu(type="button", aria-label="Abrir navegación", aria-expanded="false", aria-controls="sidebar")
+    i.bi.bi-list
+  ul(class="navbar-nav d-flex flex-row theme-success")
+    li.nav-item
+      a.nav-link.active(href='/') Home
+    li.nav-item
+      a.nav-link(href='#') Features
+    li.nav-item
+      a.nav-link(href='/admin') Admin
+  .topbar-actions
+    label.search-box(for="global-search")
+      i.bi.bi-search
+      input#global-search(type="search", placeholder="Buscar...", aria-label="Buscar en el panel")
+      span.search-shortcut ⌘ K
+    button.icon-button.notification-button(type="button", aria-label="Notificaciones")
+      i.bi.bi-bell
+      span.notification-dot
+    .topbar-avatar LM
+    span.navbar-text.d-flex.gap-3
+      button.btn-solid.theme-success#btn-login Login
+      button.btn-outline.theme-success#btn-register Register

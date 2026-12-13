@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { home, login, register } from '../../controllers/index.controller.js';
+import { home, login, register } from '../../controllers/home/index.js';
 const router = Router();
 
 router.get('/', home);

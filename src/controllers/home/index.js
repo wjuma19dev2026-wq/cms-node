@@ -1,15 +1,17 @@
 export const home = (req, res) => {
-  res.render('pages/home', {
+  res.render('pages/home/index', {
     title: 'Inicio',
   });
 };
+
 export const login = (req, res) => {
-  res.render('pages/login', {
+  res.render('pages/home/login', {
     title: 'Login',
   });
 };
+
 export const register = (req, res) => {
-  res.render('pages/register', {
+  res.render('pages/home/register', {
     title: 'Registro',
   });
 };
