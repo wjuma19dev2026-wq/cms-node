@@ -2,39 +2,43 @@ aside.sidebar#sidebar
   a.brand(href="/", aria-label="Northstar, inicio")
     span.brand-mark
       i.bi.bi-compass-fill
-    span.brand-name northstar
+    span.brand-name Cenitline Blog
   .workspace-switcher
     .workspace-avatar N
     .workspace-copy
-      strong Northstar Studio
+      strong Cenitline Studio
       small Espacio de trabajo
     i.bi.bi-chevron-down.workspace-chevron
   .nav-section-label WORKSPACE
   nav(aria-label="Navegación principal")
-    a.nav-link.active(href="#overview", aria-current="page")
+    a.nav-link(href="/admin/dashboard", aria-current="page")
       i.bi.bi-grid-1x2
-      span Overview
-    a.nav-link(href="#analytics")
-      i.bi.bi-bar-chart-line
-      span Analytics
-      span.nav-count 4
-    a.nav-link(href="#customers")
-      i.bi.bi-people
-      span Clientes
-    a.nav-link(href="#orders")
-      i.bi.bi-bag
-      span Pedidos
-    a.nav-link(href="#products")
-      i.bi.bi-box-seam
-      span Productos
-  .nav-section-label.management-label MANAGEMENT
-  nav(aria-label="Administración")
-    a.nav-link(href="#team")
-      i.bi.bi-person-gear
-      span Equipo
-    a.nav-link(href="#settings")
-      i.bi.bi-sliders
-      span Ajustes
+      span Dashboard
+    include ./admin/admin-side-nav
+  //-   a.nav-link.active(href="#overview", aria-current="page")
+  //-     i.bi.bi-grid-1x2
+  //-     span Overview
+  //-   a.nav-link(href="#analytics")
+  //-     i.bi.bi-bar-chart-line
+  //-     span Analytics
+  //-     span.nav-count 4
+  //-   a.nav-link(href="#customers")
+  //-     i.bi.bi-people
+  //-     span Clientes
+  //-   a.nav-link(href="#orders")
+  //-     i.bi.bi-bag
+  //-     span Pedidos
+  //-   a.nav-link(href="#products")
+  //-     i.bi.bi-box-seam
+  //-     span Productos
+  //- .nav-section-label.management-label MANAGEMENT
+  //- nav(aria-label="Administración")
+  //-   a.nav-link(href="#team")
+  //-     i.bi.bi-person-gear
+  //-     span Equipo
+  //-   a.nav-link(href="#settings")
+  //-     i.bi.bi-sliders
+  //-     span Ajustes
   .sidebar-bottom
     .help-card
       .help-icon

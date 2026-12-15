@@ -3,14 +3,23 @@ html(lang="es")
   head
     meta(charset="UTF-8")
     link(rel="stylesheet" href="/css/bootstrap.min.css")
-
     link(href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css", rel="stylesheet")
-
     link(rel="stylesheet" href="/css/styles.css")
     title CMS | #{title}
   body
-    include ../partials/header
-    .container
-      block content
-    include ../partials/page-footer
+    .app-shell
+      //- include ../partials/aside
+      include ../partials/header
+      main
+        .page-content
+          include ../partials/page-heading
+          section.metrics-grid(aria-label="Métricas principales")
+            article.metric-card
+              block content
+
+
+          include ../partials/page-footer
+    //- script(src="/js/bootstrap.js")
+    script(type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous")
+
     script(src="/js/scripts.js")

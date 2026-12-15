@@ -1,0 +1,20 @@
+a.nav-link.active(
+  href="#posts-submenu"
+  data-bs-toggle="collapse"
+  aria-expanded="false"
+  aria-controls="posts-submenu"
+)
+  i.bi.bi-files
+  span Posts
+  i.bi.bi-chevron-down.ms-auto
+
+#posts-submenu.collapse
+  ul.nav.flex-column.ms-3
+    li.nav-item
+      a.nav-link(href="/admin/posts")
+        i.bi.bi-list-ul
+        span All Posts
+    li.nav-item
+      a.nav-link(href="/admin/posts/create")
+        i.bi.bi-plus-circle
+        span Create Post

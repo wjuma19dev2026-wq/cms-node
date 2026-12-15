@@ -8,6 +8,10 @@ for (button of buttons) {
   if (button.getAttribute('id') === 'btn-register') {
     goTo(button, '/register');
   }
+
+  if (button.getAttribute('id') === 'create-post') {
+    goTo(button, '/admin/posts/create');
+  }
 }
 
 function goTo(button, url) {

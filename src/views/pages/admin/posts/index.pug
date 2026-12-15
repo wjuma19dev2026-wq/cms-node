@@ -1,0 +1,28 @@
+extends ../../../layouts/admin.layout.pug
+block content
+
+  h3.text-capitalize explore
+
+  table.table
+    thead.theme-primary
+      tr
+        th(scope="col" class="text-capitalize") id
+        th(scope="col" class="text-capitalize") file
+        th(scope="col" class="text-capitalize") title
+        th(scope="col" class="text-capitalize") category
+        th(scope="col" class="text-capitalize") status
+        th(scope="col" class="text-capitalize") allow comments
+        th(scope="col" class="text-capitalize") view post
+        th(scope="col" class="text-capitalize") date
+    tbody
+      tr
+        th 1
+        td mpg
+        td a post
+        td tech
+        td public
+        td true
+        td
+          a(href="#") view
+        td 26 ene, 2026
+

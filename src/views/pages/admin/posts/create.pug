@@ -1,0 +1,25 @@
+extends ../../../layouts/admin.layout.pug
+block content
+
+  form(action="/admin/posts/create" method="POST")
+    .mb-3
+      label(for="title") Titulo
+      input.form-control(type="text" name="title")
+
+    .mb-3
+      label(for="status") Status
+      select.form-control(name="status")
+        option public
+        option private
+        option draft
+    .mb-3.form-field
+      input(type="checkbox" class="check" id="allowComments" name="allowComments")
+      .form-field-content
+        label(for="allowComments") Habilitar comentarios
+        small Habilita los comentarios para recibir feedbacks de tus seguidores.
+    .mb-3
+      label(for="description") Descripción
+      textarea.form-control(rows="10" name="description" placeholder="Que estas pensando? escribe aqui tu respuesta ...")
+
+    button.btn-solid.theme-primary(type="submit")
+      | #{title}

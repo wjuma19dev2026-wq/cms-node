@@ -414,6 +414,18 @@ h1 {
   background: var(--brand-dark);
   color: #fff;
 }
+.btn-primary-outline {
+  border: 1px solid var(--brand);
+  background: transparent;
+  color: var(--brand);
+}
+
+.btn-primary-outline:hover,
+.btn-primary-outline:focus {
+  border-color: var(--brand-dark);
+  background: var(--brand-soft);
+  color: var(--brand-dark);
+}
 .metrics-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
